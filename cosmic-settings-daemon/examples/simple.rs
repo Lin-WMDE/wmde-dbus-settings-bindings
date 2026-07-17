@@ -13,7 +13,7 @@ async fn main() -> zbus::Result<()> {
 	);
 
 	let (config_path, name) = proxy
-		.watch_config("com.system76.CosmicTheme.Light", 1)
+		.watch_config("fun.wmde.Theme.Light", 1)
 		.await?;
 	dbg!(&config_path, &name);
 	let config_proxy = cosmic_settings_daemon::ConfigProxy::builder(&connection)
